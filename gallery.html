@@ -1,0 +1,248 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gallery — TYM Jewellery Collections</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Cinzel:wght@500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header" id="header">
+  <a href="index.html" class="header-logo">
+    <img src="assets/image/logo/new-logo.png" alt="TYM Jewellery" class="header-logo-img">
+    <span class="header-logo-text">TYM<span class="header-logo-j">J</span></span>
+  </a>
+  <nav class="header-nav">
+    <a href="index.html">Home</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <button class="hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<div class="drawer-overlay" id="drawerOverlay"></div>
+<div class="side-drawer" id="sideDrawer">
+  <button class="side-drawer-close" id="drawerClose">&times;</button>
+  <nav class="side-drawer-nav">
+    <a href="index.html">Home</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="about.html">About Us</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</div>
+
+<main class="gallery-page-main">
+  <div class="gallery-header-bar">
+    <h1 class="gallery-header-title" id="galleryTitle">Our Collections</h1>
+  </div>
+
+  <div class="gallery-grid" id="galleryGrid">
+    <div class="gallery-item" onclick="openCollection('attigai')">
+      <img src="assets/image/attigai/attigai-1.jpeg" alt="Attigai" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+      <div class="placeholder-img">TYM<br>Attigai</div>
+      <span class="gallery-item-label">Attigai</span>
+    </div>
+    <div class="gallery-item" onclick="openCollection('baby-ornaments')">
+      <img src="assets/image/baby-ornaments/baby-1.jpeg" alt="Baby Ornaments" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+      <div class="placeholder-img">TYM<br>Baby</div>
+      <span class="gallery-item-label">Baby Ornaments</span>
+    </div>
+    <div class="gallery-item" onclick="openCollection('hair-ornaments')">
+      <img src="assets/image/hair-ornaments/hair-1.jpeg" alt="Hair Ornaments" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+      <div class="placeholder-img">TYM<br>Hair</div>
+      <span class="gallery-item-label">Hair Ornaments</span>
+    </div>
+    <div class="gallery-item" onclick="openCollection('jimikki')">
+      <img src="assets/image/jimikki/jimikki-1.jpeg" alt="Jimikki" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+      <div class="placeholder-img">TYM<br>Jimikki</div>
+      <span class="gallery-item-label">Jimikki</span>
+    </div>
+    <div class="gallery-item" onclick="openCollection('kasu-malai')">
+      <img src="assets/image/kasu-malai/malai-1.jpeg" alt="Kasu Malai" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+      <div class="placeholder-img">TYM<br>Kasu Malai</div>
+      <span class="gallery-item-label">Kasu Malai</span>
+    </div>
+    <div class="gallery-item" onclick="openCollection('kolusu')">
+      <img src="assets/image/kolusu/kolusu-1.jpeg" alt="Kolusu" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+      <div class="placeholder-img">TYM<br>Kolusu</div>
+      <span class="gallery-item-label">Kolusu</span>
+    </div>
+    <div class="gallery-item" onclick="openCollection('metti')">
+      <img src="assets/image/metti/metti-1.jpeg" alt="Metti" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+      <div class="placeholder-img">TYM<br>Metti</div>
+      <span class="gallery-item-label">Metti</span>
+    </div>
+    <div class="gallery-item" onclick="openCollection('modhiram')">
+      <img src="assets/image/modhiram/modhiram-1.jpeg" alt="Modhiram" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+      <div class="placeholder-img">TYM<br>Modhiram</div>
+      <span class="gallery-item-label">Modhiram</span>
+    </div>
+    <div class="gallery-item" onclick="openCollection('mogappu-chains')">
+      <img src="assets/image/mogappu-chains/mogappu-1.jpeg" alt="Mogappu Chains" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+      <div class="placeholder-img">TYM<br>Mogappu</div>
+      <span class="gallery-item-label">Mogappu Chains</span>
+    </div>
+    <div class="gallery-item" onclick="openCollection('nethichutti')">
+      <img src="assets/image/nethichutti/nethichutti-1.jpeg" alt="Nethichutti" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+      <div class="placeholder-img">TYM<br>Nethichutti</div>
+      <span class="gallery-item-label">Nethichutti</span>
+    </div>
+    <div class="gallery-item" onclick="openCollection('oddiyanam')">
+      <img src="assets/image/oddiyanam/oddiyanam-1.jpeg" alt="Oddiyanam" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+      <div class="placeholder-img">TYM<br>Oddiyanam</div>
+      <span class="gallery-item-label">Oddiyanam</span>
+    </div>
+    <div class="gallery-item" onclick="openCollection('traditional-thali')">
+      <img src="assets/image/traditional-thali/thali-1.jpeg" alt="Traditional Thali" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+      <div class="placeholder-img">TYM<br>Thali</div>
+      <span class="gallery-item-label">Traditional Thali</span>
+    </div>
+    <div class="gallery-item" onclick="openCollection('valayal')">
+      <img src="assets/image/valayal/valayal-1.jpeg" alt="Valayal" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+      <div class="placeholder-img">TYM<br>Valayal</div>
+      <span class="gallery-item-label">Valayal</span>
+    </div>
+    <div class="gallery-item" onclick="openCollection('vanki')">
+      <img src="assets/image/vanki/vanki-1.jpeg" alt="Vanki" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+      <div class="placeholder-img">TYM<br>Vanki</div>
+      <span class="gallery-item-label">Vanki</span>
+    </div>
+  </div>
+
+  <div class="gallery-inner-view" id="innerView" style="display:none;">
+    <button class="gallery-back-btn" id="backBtn">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+      Back to All Collections
+    </button>
+    <div class="gallery-items-grid" id="itemsGrid"></div>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-col">
+      <div class="footer-brand-info">
+        <img src="assets/image/logo/new-logo.png" alt="TYM" class="footer-logo-img">
+        <span class="footer-brand-name">TYM JEWELLERY</span>
+        <p class="footer-text">Timeless elegance • Crafted with grace since 2012. We celebrate India's rich jewellery heritage through handcrafted pieces that honour tradition while embracing modern sophistication.</p>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <a href="index.html" class="footer-link">Home</a>
+      <a href="gallery.html" class="footer-link">Gallery</a>
+      <a href="about.html" class="footer-link">About Us</a>
+      <a href="contact.html" class="footer-link">Contact</a>
+    </div>
+    <div class="footer-col">
+      <h4>Visit Us</h4>
+      <p class="footer-text">458/1, Madhakovil Street,<br>Mathur, Thanjavur — 614206</p>
+      <h4 style="margin-top:20px;">Policies</h4>
+      <a href="hygiene.html" class="footer-link">Hygiene Pledge</a>
+      <a href="rental.html" class="footer-link">Rental Policy</a>
+      <a href="terms.html" class="footer-link">Terms of Service</a>
+      <a href="privacy.html" class="footer-link">Privacy Ethics</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="footer-bottom-inner">
+      <p>&copy; 2026 TYM Jewellery. All Rights Reserved.</p>
+      <div class="footer-agency">
+        <span class="footer-text" style="font-size:0.75rem;">Crafted by</span>
+        <img src="assets/image/tym-agency/tym-logo.jpeg" alt="THE YOUTH MINT" class="footer-agency-logo">
+        <div class="footer-agency-text">
+          <strong>THE YOUTH MINT</strong> — Empowering the youth, forging the future.<br>
+          <a href="mailto:office.theyouthmint@gmail.com">office.theyouthmint@gmail.com</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  var hamburger = document.getElementById('hamburger');
+  var drawer = document.getElementById('sideDrawer');
+  var overlay = document.getElementById('drawerOverlay');
+  var closeBtn = document.getElementById('drawerClose');
+
+  function toggleDrawer(e) {
+    if (e) e.preventDefault();
+    drawer.classList.toggle('active');
+    overlay.classList.toggle('active');
+    hamburger.classList.toggle('active');
+  }
+
+  hamburger.addEventListener('click', toggleDrawer);
+  closeBtn.addEventListener('click', toggleDrawer);
+  overlay.addEventListener('click', toggleDrawer);
+
+  document.querySelectorAll('.side-drawer-nav a').forEach(function(link) {
+    link.addEventListener('click', function() {
+      if (drawer.classList.contains('active')) toggleDrawer();
+    });
+  });
+
+  window.addEventListener('scroll', function() {
+    document.getElementById('header').classList.toggle('scrolled', window.scrollY > 50);
+  });
+});
+
+var collections = {
+  'attigai': { name: 'Attigai', folder: 'attigai', prefix: 'attigai' },
+  'baby-ornaments': { name: 'Baby Ornaments', folder: 'baby-ornaments', prefix: 'baby' },
+  'hair-ornaments': { name: 'Hair Ornaments', folder: 'hair-ornaments', prefix: 'hair' },
+  'jimikki': { name: 'Jimikki', folder: 'jimikki', prefix: 'jimikki' },
+  'kasu-malai': { name: 'Kasu Malai', folder: 'kasu-malai', prefix: 'malai' },
+  'kolusu': { name: 'Kolusu', folder: 'kolusu', prefix: 'kolusu' },
+  'metti': { name: 'Metti', folder: 'metti', prefix: 'metti' },
+  'modhiram': { name: 'Modhiram', folder: 'modhiram', prefix: 'modhiram' },
+  'mogappu-chains': { name: 'Mogappu Chains', folder: 'mogappu-chains', prefix: 'mogappu' },
+  'nethichutti': { name: 'Nethichutti', folder: 'nethichutti', prefix: 'nethichutti' },
+  'oddiyanam': { name: 'Oddiyanam', folder: 'oddiyanam', prefix: 'oddiyanam' },
+  'traditional-thali': { name: 'Traditional Thali', folder: 'traditional-thali', prefix: 'thali' },
+  'valayal': { name: 'Valayal', folder: 'valayal', prefix: 'valayal' },
+  'vanki': { name: 'Vanki', folder: 'vanki', prefix: 'vanki' }
+};
+
+function openCollection(key) {
+  var data = collections[key];
+  if (!data) return;
+
+  document.getElementById('galleryGrid').style.display = 'none';
+  document.getElementById('innerView').style.display = 'block';
+  document.getElementById('galleryTitle').textContent = data.name;
+
+  var waText = encodeURIComponent('Hello TYM Jewellery ... I am interested in the ' + data.name + ' collection. Could you please share more details and pricing?');
+  var waLink = 'https://wa.me/916381649243?text=' + waText;
+  var html = '';
+
+  for (var i = 1; i <= 6; i++) {
+    var img = 'assets/image/' + data.folder + '/' + data.prefix + '-' + i + '.jpeg';
+    var id = data.prefix + '-' + i;
+    html += '<div class="gallery-detail-card">' +
+      '<img src="' + img + '" alt="' + data.name + ' ' + i + '" onerror="this.style.display=\'none\';this.nextElementSibling.style.display=\'flex\';">' +
+      '<div class="placeholder-img">TYM Luxury<br>Image Missing</div>' +
+      '<div class="gallery-detail-info">' +
+      '<div class="gallery-detail-name">' + data.name + '</div>' +
+      '<div class="gallery-detail-id">ID: ' + id + '</div>' +
+      '<a href="' + waLink + '" target="_blank" class="gallery-detail-btn">Book on WhatsApp</a>' +
+      '</div></div>';
+  }
+
+  document.getElementById('itemsGrid').innerHTML = html;
+}
+
+document.getElementById('backBtn').addEventListener('click', function() {
+  document.getElementById('innerView').style.display = 'none';
+  document.getElementById('galleryGrid').style.display = 'grid';
+  document.getElementById('galleryTitle').textContent = 'Our Collections';
+});
+</script>
+</body>
+</html>
